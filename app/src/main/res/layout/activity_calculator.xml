@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:id="@+id/tvDisplay"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:background="@color/calc_display"
+            android:gravity="bottom|end"
+            android:longClickable="true"
+            android:padding="16dp"
+            android:text="@string/zero_digit"
+            android:textColor="@color/calc_text"
+            android:textSize="36sp"
+            tools:text="12345" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|start"
+            android:padding="10dp"
+            android:text="@string/calculator_hint_long_press"
+            android:textColor="#88FFFFFF"
+            android:textSize="12sp" />
+    </FrameLayout>
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:stretchColumns="0,1,2,3">
+
+        <TableRow tools:ignore="RtlSymmetry">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnC"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_height="76dp"
+                android:text="@string/key_c"
+                android:textColor="@color/calc_text" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCe"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_height="76dp"
+                android:text="@string/key_ce"
+                android:textColor="@color/calc_text" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPercent"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_height="76dp"
+                android:text="%"
+                android:textColor="@color/calc_text" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDiv"
+                android:layout_height="76dp"
+                android:text="@string/key_div"
+                android:textColor="@color/calc_key_accent"
+                tools:ignore="RtlHardcoded, ButtonStyle" />
+        </TableRow>
+        <TableRow tools:ignore="RtlSymmetry">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn7"
+                android:layout_height="76dp"
+                android:text="7" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn8"
+                android:layout_height="76dp"
+                android:text="8" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn9"
+                android:layout_height="76dp"
+                android:text="9" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnMul"
+                android:layout_height="76dp"
+                android:text="@string/key_mul"
+                android:textColor="@color/calc_key_accent" />
+        </TableRow>
+        <TableRow tools:ignore="RtlSymmetry">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn4"
+                android:layout_height="76dp"
+                android:text="4" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn5"
+                android:layout_height="76dp"
+                android:text="5" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn6"
+                android:layout_height="76dp"
+                android:text="6" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSub"
+                android:layout_height="76dp"
+                android:text="@string/key_sub"
+                android:textColor="@color/calc_key_accent" />
+        </TableRow>
+        <TableRow tools:ignore="RtlSymmetry">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn1"
+                android:layout_height="76dp"
+                android:text="1" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn2"
+                android:layout_height="76dp"
+                android:text="2" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn3"
+                android:layout_height="76dp"
+                android:text="3" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAdd"
+                android:layout_height="76dp"
+                android:text="@string/key_add"
+                android:textColor="@color/calc_key_accent" />
+        </TableRow>
+        <TableRow tools:ignore="RtlSymmetry">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn0"
+                android:layout_height="76dp"
+                android:layout_span="2"
+                android:text="0" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDot"
+                android:layout_height="76dp"
+                android:text="." />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEq"
+                android:layout_height="76dp"
+                android:text="="
+                android:textColor="@color/calc_key_accent" />
+        </TableRow>
+    </TableLayout>
+</LinearLayout>

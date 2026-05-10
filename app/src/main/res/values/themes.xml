@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SecretCalc.Calculator" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:statusBarColor">@color/calc_bg</item>
+        <item name="android:navigationBarColor">@color/calc_bg</item>
+        <item name="android:windowBackground">@color/calc_bg</item>
+    </style>
+
+    <style name="Theme.SecretCalc.Messenger" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/tg_blue</item>
+        <item name="colorSurface">@color/tg_bg</item>
+        <item name="android:statusBarColor">@color/tg_blue</item>
+        <item name="android:navigationBarColor">@color/tg_bg</item>
+    </style>
+</resources>

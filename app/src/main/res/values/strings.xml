@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_label_calculator">Калькулятор</string>
+    <string name="app_label_messenger">Чат</string>
+    <string name="calculator_hint_long_press">Удерживайте дисплей</string>
+    <string name="pair_title">Связь пары</string>
+    <string name="pair_hint">Один и тот же ключ на обоих телефонах (лучше 20+ случайных символов).</string>
+    <string name="pair_connect">Подключиться</string>
+    <string name="pair_generate">Сгенерировать</string>
+    <string name="chat_title">Переписка</string>
+    <string name="profile">Профиль</string>
+    <string name="name">Имя</string>
+    <string name="save">Сохранить</string>
+    <string name="choose_avatar">Аватар</string>
+    <string name="message_hint">Сообщение…</string>
+    <string name="edit_message">Изменить</string>
+    <string name="delete_message">Удалить</string>
+    <string name="edited_suffix"> (изм.)</string>
+    <string name="voice_hold">Удерживайте для записи</string>
+    <string name="firebase_setup">Замените app/google-services.json на файл из консоли Firebase для пакета com.couplecalc.secret и включите Firestore, Storage, Anonymous Auth.</string>
+    <string name="zero_digit">0</string>
+    <string name="key_c">C</string>
+    <string name="key_ce">CE</string>
+    <string name="key_div">÷</string>
+    <string name="key_mul">×</string>
+    <string name="key_sub">−</string>
+    <string name="key_add">+</string>
+    <string name="send">Отправить</string>
+    <string name="attach_media">Вложения</string>
+    <string name="play_voice">Воспроизведение голосового</string>
+    <string name="attach_photo_item">Фото</string>
+    <string name="attach_video_item">Видео</string>
+    <string name="recording_voice">Запись…</string>
+    <string name="recording_failed">Не удалось записать звук</string>
+</resources>

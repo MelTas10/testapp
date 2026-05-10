@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="calc_bg">#FF1C1C1C</color>
+    <color name="calc_key">#FF2D2D2D</color>
+    <color name="calc_key_accent">#FFFF9500</color>
+    <color name="calc_display">#FF0A0A0A</color>
+    <color name="calc_text">#FFFFFFFF</color>
+
+    <color name="tg_blue">#FF3390EC</color>
+    <color name="tg_bg">#FFF0F0F0</color>
+    <color name="bubble_out">#FFE1FFC7</color>
+    <color name="bubble_in">#FFFFFFFF</color>
+</resources>
